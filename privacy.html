@@ -11,7 +11,7 @@ h1 { font-size: 1.7em; } h2 { font-size: 1.15em; margin-top: 1.6em; }
 </head>
 <body>
 <h1>PassPMP Privacy Policy</h1>
-<p>Last updated: November 20, 2026</p>
+<p>Last updated: November 26, 2026</p>
 <p>PassPMP is a self-study app for the PMP certification exam. It was built privacy-first: the app does not collect your personal information.</p>
 
 <h2>What the app stores</h2>
@@ -22,11 +22,15 @@ h1 { font-size: 1.7em; } h2 { font-size: 1.15em; margin-top: 1.6em; }
 <li>No accounts and no sign-up.</li>
 <li>No analytics, advertising, or tracking.</li>
 <li>No sale or sharing of personal information, because none is collected.</li>
-<li>No third-party SDKs that collect data.</li>
+<li>No analytics, advertising, or tracking SDKs.</li>
+<li>If you use the voice tutor, your tutor messages are processed as described below.</li>
 </ul>
 
 <h2>Network connections</h2>
 <p>The app connects to our content host (Cloudflare R2) only to stream or download the audio recordings for questions and explanations. Your device sends no personal information with those requests beyond the standard technical data any web connection carries (such as your IP address), which the hosting provider may record in server logs under its own privacy policy.</p>
+
+<h2>The voice tutor</h2>
+<p>The Tutor plan includes a voice tutor. When you send the tutor a message, your message, the study question you are asking about (if any), and an anonymous ID the app generates on your device are sent over an encrypted connection to our tutor service, which passes your message to our AI provider (Anthropic) to compose the reply. Replies are spoken aloud in a generated voice, and the reply text is sent to our speech provider (OpenAI) to create the audio. We keep a monthly total of your tutor usage (measured in tokens and minutes) under that anonymous ID so we can apply the plan's 300-minute monthly cap. We do not ask for your name or email, and tutor messages are not used for advertising or tracking. Do not type personal information into tutor messages.</p>
 
 <h2>The public demo website</h2>
 <p>The free web demo of PassPMP is hosted on GitHub Pages. GitHub may collect basic technical information about visitors under the GitHub Privacy Statement. The demo stores your progress in your own browser only.</p>
